@@ -18,6 +18,10 @@ flowchart TD
 - The design proposal outlines a bidirectional DC–DC interface and a power-sharing controller.
 - The proposed strategy assigns transient loads to the supercapacitor while the battery handles sustained demand.
 
+## Pin assignments
+
+Pin allocation is pending in the available project records.
+
 ## Setup and verification
 
 1. Read the proposal as a power-sharing concept and compare the roles assigned to the battery and supercapacitor.
@@ -26,3 +30,16 @@ flowchart TD
 ## Configuration notes
 
 - The authored slide deck is a proposal. An implemented circuit and pinout are open.
+
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Battery branch | Supplies sustained demand in the proposal | Proposed component class |
+| Supercapacitor branch | Supports transient demand in the proposal | Proposed component class |
+| Bidirectional DC–DC interface | Connects the storage branch to the bus | Proposed subsystem |
+| Power-sharing controller | Allocates demand between storage branches | Proposed subsystem |
+
+## Release notes
+
+- The supplied design artifact is a system proposal. The component list identifies proposed subsystems and implementation files remain open.
