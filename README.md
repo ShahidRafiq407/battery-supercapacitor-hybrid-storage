@@ -2,7 +2,7 @@
 
 Project proposal for pairing battery energy storage with a supercapacitor to handle short bursts of demand.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Battery and Supercapacitor Hybrid Storage guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/battery-and-supercapacitor-hybrid-storage/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Battery and Supercapacitor Hybrid Storage guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/hybrid-energy-storage/).
 
 **Stage** · Design proposal
 
