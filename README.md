@@ -2,6 +2,8 @@
 
 Project proposal for pairing battery energy storage with a supercapacitor to handle short bursts of demand.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Battery and Supercapacitor Hybrid Storage guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/battery-and-supercapacitor-hybrid-storage/).
+
 **Stage** · Design proposal
 
 ## Proposed workflow
@@ -43,3 +45,7 @@ Pin allocation is pending in the available project records.
 ## Release notes
 
 - The supplied design artifact is a system proposal. The component list identifies proposed subsystems and implementation files remain open.
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
